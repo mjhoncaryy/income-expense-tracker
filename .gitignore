@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Production / generated files
+*.tsbuildinfo
+next-env.d.ts
+FRONTEND.md
+PRODUCT.md
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Local IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / coverage artifacts
+coverage/
+.playwright/
+playwright-report/
+test-results/
+
+# Cache files
+.cache/
+.turbo/
+.vercel/
+
+# Local Claude / harness files
+.claude/
+
+# Misc local-only files
+*.local
+
