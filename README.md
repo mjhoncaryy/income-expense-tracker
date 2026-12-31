@@ -94,4 +94,3 @@ npm run typecheck  # Run TypeScript checks
 ## Notes
 
 Because this is frontend-only, refreshing the app will not save new transactions or categories permanently. Future backend work can connect the existing UI to Supabase Auth and Database.
- 
