@@ -1,7 +1,5 @@
 # Income Outcome Tracker
 
-> First version. Superseded by [v1.3](https://github.com/mjhoncaryy/income-expense-tracker-v1.3).
-
 A frontend-only personal finance dashboard for tracking income, expenses, categories, and monthly reports.
 
 This project is currently a **frontend-only website**. It does not include real authentication, database storage, backend APIs, or Supabase integration yet. All financial data shown in the dashboard is mock/demo data used to demonstrate the UI and user experience.
